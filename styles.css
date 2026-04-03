@@ -1,0 +1,143 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    background-color: rgb(177, 85, 85);
+}
+.nav{
+    height: 40px;
+    background-color: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    gap: 20px;
+}
+.search-con{
+    height: 30px;
+    width: 150px;
+    display: flex;
+    flex-grow: 1;
+}
+button{
+    background-color: yellow;
+    width: 80px;
+    height: 30px;
+}
+.panel{
+    height: 40px;
+    background-color:rgb(48, 47, 47);
+    display: flex;
+    gap: 20px;
+    color: azure;
+    justify-content: space-evenly;
+
+}
+.panel-ops p{
+    display: inline;
+    font-size: 18px;
+}
+.panel-ops{
+    width: 70%;
+}
+.img{
+    background-image:url("background.jpg");
+    width: 1136px;
+    height:280px;
+    background-size:cover;
+}
+#box{
+    display: flex;
+    justify-content: space-evenly;
+    bottom: 50%;
+    align-items: flex-end;
+}
+
+#a, #b, #c, #d{
+    height: 400px;
+    width: 306px;
+    background-color: white;
+    margin: 10px;
+    border: 2px solid white;
+
+}
+#a{
+    background-image: url("suhail.jpg");
+    background-size: cover;
+}
+#b{
+    background-image: url("kapde3.jpg");
+    display: flex;
+    text-emphasis-position: 20px;
+}
+#c{
+    background-image: url("kapde4.jpg");
+}
+#d{
+    background-image: url("kapde6.jpg");
+}
+#ppp{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: flex-end;
+}
+#p1, #p2, #p3, #p4, #p5{
+    height: 150px;
+    width: 180px;
+    background-color: black;
+    border: 2px solid white;
+}
+#p1{
+    background-image: url("444.jpg");
+}
+#p2{
+    background-image: url("222.jpg");
+}
+#p3{
+    background-image: url("333.jpg");
+}
+#p4{
+    background-image: url("111.jpg");
+}
+#p5{
+    background-image: url("555.jpg");
+}
+#bike{
+    width: 1200px;
+    height: 400px;
+    display: inline;
+    position: relative;
+    color:black;
+
+}
+#bk, #bk2, #bk3{
+    width: 365px;
+    height: 300px;
+}
+#nich{
+    height: 140px;
+    border: 2px solid black;
+    text-align: center;
+    background-color: aliceblue;
+}
+#bak{
+    height: 20px;
+    padding: 15px;
+    background-color: dimgray;
+    text-align: center;
+}
+#foot{
+    height: 300px;
+    background-color: darkslategray;
+    color: cornsilk;
+    display: flex;
+    justify-content: space-evenly;
+}
+#foot a {
+    display: block;
+    margin-top: 10px;
+}
+ul{
+    margin-top: 10px;
+}border: 2px solid rgb(24
